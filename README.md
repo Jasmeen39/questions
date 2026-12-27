@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Jasmeen39/questions/tree/master/0078-subsets) |
 | [0120-triangle](https://github.com/Jasmeen39/questions/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Jasmeen39/questions/tree/master/0198-house-robber) |
+| [0209-minimum-size-subarray-sum](https://github.com/Jasmeen39/questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Jasmeen39/questions/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/Jasmeen39/questions/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Jasmeen39/questions/tree/master/0217-contains-duplicate) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Jasmeen39/questions/tree/master/0209-minimum-size-subarray-sum) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Jasmeen39/questions/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1854-maximum-population-year](https://github.com/Jasmeen39/questions/tree/master/1854-maximum-population-year) |
 ## Hash Table
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Jasmeen39/questions/tree/master/0069-sqrtx) |
+| [0209-minimum-size-subarray-sum](https://github.com/Jasmeen39/questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Jasmeen39/questions/tree/master/0268-missing-number) |
 | [1539-kth-missing-positive-number](https://github.com/Jasmeen39/questions/tree/master/1539-kth-missing-positive-number) |
 ## Linked List
@@ -377,4 +380,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jasmeen39/questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/Jasmeen39/questions/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
