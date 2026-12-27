@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Jasmeen39/questions/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/Jasmeen39/questions/tree/master/0078-subsets) |
 | [0120-triangle](https://github.com/Jasmeen39/questions/tree/master/0120-triangle) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jasmeen39/questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Jasmeen39/questions/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/Jasmeen39/questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Jasmeen39/questions/tree/master/0213-house-robber-ii) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Jasmeen39/questions/tree/master/0031-next-permutation) |
 | [0141-linked-list-cycle](https://github.com/Jasmeen39/questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Jasmeen39/questions/tree/master/0142-linked-list-cycle-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jasmeen39/questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0763-partition-labels](https://github.com/Jasmeen39/questions/tree/master/0763-partition-labels) |
 | [0832-flipping-an-image](https://github.com/Jasmeen39/questions/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/Jasmeen39/questions/tree/master/0876-middle-of-the-linked-list) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Jasmeen39/questions/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jasmeen39/questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Jasmeen39/questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Jasmeen39/questions/tree/master/0268-missing-number) |
 | [1539-kth-missing-positive-number](https://github.com/Jasmeen39/questions/tree/master/1539-kth-missing-positive-number) |
